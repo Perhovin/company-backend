@@ -30,6 +30,15 @@ dotnet run
 
 Open `https://localhost:<port>/swagger`.
 
+## Screenshots (Swagger UI)
+
+| | |
+|---|---|
+| ![Overview](docs/screenshots/01-swagger-overview.png) **Endpoints overview** | ![GET all](docs/screenshots/02-get-all-products.png) **GET /api/products - 200** |
+| ![POST](docs/screenshots/03-post-create-201.png) **POST /api/products - 201 Created** | ![DELETE](docs/screenshots/04-delete-204.png) **DELETE /api/products/{id} - 204** |
+| ![404](docs/screenshots/05-get-after-delete-404.png) **GET after delete - 404** | ![Search](docs/screenshots/06-search.png) **GET /api/products/search - 200** |
+| ![PUT](docs/screenshots/07-put-update-200.png) **PUT /api/products/{id} - 200** | |
+
 ## Structure
 
 ```
