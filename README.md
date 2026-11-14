@@ -2,6 +2,8 @@
 
 .NET 10 Minimal API for managing products, backed by Azure SQL (EF Core). Based on the [06-backend-frontend](https://github.com/icebeam7/oop-tutorials/tree/main/06-backend-frontend) tutorial.
 
+![Demo](docs/demo.gif)
+
 ## What was done
 
 - Created the `CompanySolution` solution and the `Backend.Api` Minimal API project (`backend/Backend.Api`).
