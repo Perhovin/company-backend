@@ -1,6 +1,6 @@
 # CompanySolution – Backend and Frontend
 
-.NET 10 Minimal API for managing products, backed by Azure SQL (EF Core), and a Razor Pages frontend that uses it. Based on the [06-backend-frontend](https://github.com/icebeam7/oop-tutorials/tree/main/06-backend-frontend) tutorial.
+.NET 10 Minimal API for managing products, backed by Azure SQL (EF Core), and a Razor Pages frontend that uses it.
 
 ![Demo](docs/demo.gif)
 
